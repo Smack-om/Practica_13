@@ -1,0 +1,8 @@
+D:\source\repos\Library_3\Library_3\bin\Debug\Library_3.exe.config
+D:\source\repos\Library_3\Library_3\bin\Debug\Library_3.exe
+D:\source\repos\Library_3\Library_3\bin\Debug\Library_3.pdb
+D:\source\repos\Library_3\Library_3\obj\Debug\Library_3.csproj.AssemblyReference.cache
+D:\source\repos\Library_3\Library_3\obj\Debug\Library_3.csproj.CoreCompileInputs.cache
+D:\source\repos\Library_3\Library_3\obj\Debug\Library_3.exe
+D:\source\repos\Library_3\Library_3\obj\Debug\Library_3.pdb
+D:\source\repos\Library_3\Library_3\obj\Debug\Library_3.exe.config

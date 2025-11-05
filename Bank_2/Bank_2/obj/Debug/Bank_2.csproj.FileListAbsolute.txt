@@ -1,0 +1,8 @@
+D:\source\repos\Bank_2\Bank_2\obj\Debug\Bank_2.csproj.AssemblyReference.cache
+D:\source\repos\Bank_2\Bank_2\obj\Debug\Bank_2.csproj.CoreCompileInputs.cache
+D:\source\repos\Bank_2\Bank_2\bin\Debug\Bank_2.exe.config
+D:\source\repos\Bank_2\Bank_2\bin\Debug\Bank_2.exe
+D:\source\repos\Bank_2\Bank_2\bin\Debug\Bank_2.pdb
+D:\source\repos\Bank_2\Bank_2\obj\Debug\Bank_2.exe
+D:\source\repos\Bank_2\Bank_2\obj\Debug\Bank_2.pdb
+D:\source\repos\Bank_2\Bank_2\obj\Debug\Bank_2.exe.config

@@ -1,0 +1,8 @@
+D:\source\repos\Company_1\Company_1\bin\Debug\Company_1.exe.config
+D:\source\repos\Company_1\Company_1\bin\Debug\Company_1.exe
+D:\source\repos\Company_1\Company_1\bin\Debug\Company_1.pdb
+D:\source\repos\Company_1\Company_1\obj\Debug\Company_1.csproj.AssemblyReference.cache
+D:\source\repos\Company_1\Company_1\obj\Debug\Company_1.csproj.CoreCompileInputs.cache
+D:\source\repos\Company_1\Company_1\obj\Debug\Company_1.exe
+D:\source\repos\Company_1\Company_1\obj\Debug\Company_1.pdb
+D:\source\repos\Company_1\Company_1\obj\Debug\Company_1.exe.config

@@ -1,0 +1,8 @@
+D:\source\repos\Kursi_4\Kursi_4\obj\Debug\Kursi_4.csproj.AssemblyReference.cache
+D:\source\repos\Kursi_4\Kursi_4\obj\Debug\Kursi_4.csproj.CoreCompileInputs.cache
+D:\source\repos\Kursi_4\Kursi_4\bin\Debug\Kursi_4.exe.config
+D:\source\repos\Kursi_4\Kursi_4\bin\Debug\Kursi_4.exe
+D:\source\repos\Kursi_4\Kursi_4\bin\Debug\Kursi_4.pdb
+D:\source\repos\Kursi_4\Kursi_4\obj\Debug\Kursi_4.exe
+D:\source\repos\Kursi_4\Kursi_4\obj\Debug\Kursi_4.pdb
+D:\source\repos\Kursi_4\Kursi_4\obj\Debug\Kursi_4.exe.config

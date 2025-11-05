@@ -1,0 +1,8 @@
+D:\source\repos\Zoo_5\Zoo_5\bin\Debug\Zoo_5.exe.config
+D:\source\repos\Zoo_5\Zoo_5\bin\Debug\Zoo_5.exe
+D:\source\repos\Zoo_5\Zoo_5\bin\Debug\Zoo_5.pdb
+D:\source\repos\Zoo_5\Zoo_5\obj\Debug\Zoo_5.csproj.AssemblyReference.cache
+D:\source\repos\Zoo_5\Zoo_5\obj\Debug\Zoo_5.csproj.CoreCompileInputs.cache
+D:\source\repos\Zoo_5\Zoo_5\obj\Debug\Zoo_5.exe
+D:\source\repos\Zoo_5\Zoo_5\obj\Debug\Zoo_5.pdb
+D:\source\repos\Zoo_5\Zoo_5\obj\Debug\Zoo_5.exe.config
